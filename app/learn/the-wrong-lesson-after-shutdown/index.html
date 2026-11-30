@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Why Founders Draw the Wrong Lesson After Shutdown · The 90 Protocol</title>
+<meta name="description" content="Your post-mortem narrative feels rigorous. Kahneman and Edmondson show why the lesson founders draw after a shutdown is usually wrong, and how to audit it.">
+<link rel="canonical" href="https://the90protocol.com/learn/the-wrong-lesson-after-shutdown/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why Founders Draw the Wrong Lesson After Shutdown">
+<meta property="og:description" content="Your post-mortem narrative feels rigorous. Research on System 1 reasoning and failure attribution shows why the lesson you extract is usually wrong, and what corrects it.">
+<meta property="og:url" content="https://the90protocol.com/learn/the-wrong-lesson-after-shutdown/">
+<meta property="og:site_name" content="The 90 Protocol">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why Founders Draw the Wrong Lesson After Shutdown">
+<meta name="twitter:description" content="Your post-mortem feels like clear analysis. Research shows why the lesson founders draw is usually wrong, and how to audit it with sources.">
+<style>
+  :root{--ink:#dfe9f6;--muted:#aeb9c9;--faint:#8593a6;--blue:#5ad1ff;--green:#3ee089;--line:#27313f;--bg:#05080c;--panel:#0a0f16}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.7}
+  a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline}
+  .top{border-bottom:1px solid var(--line);background:#070a0f;position:sticky;top:0;z-index:5}
+  .top .in{max-width:760px;margin:0 auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between}
+  .top .logo{font-size:12px;letter-spacing:3px;font-weight:800;color:var(--ink)}
+  .top .logo small{display:block;font-weight:400;letter-spacing:1px;font-size:9.5px;color:var(--faint);margin-top:2px}
+  .top nav a{font-size:12.5px;color:var(--muted);margin-left:18px}
+  .wrap{max-width:680px;margin:0 auto;padding:40px 22px 26px}
+  .kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--blue);font-weight:800}
+  h1{font-size:30px;line-height:1.25;letter-spacing:.2px;margin:14px 0 12px}
+  .dek{font-size:16px;color:var(--muted);margin:0}
+  .meta{font-size:12px;color:var(--faint);margin:16px 0 0;border-top:1px solid var(--line);padding-top:14px}
+  article{max-width:680px;margin:0 auto;padding:6px 22px 10px}
+  article h2{font-size:21px;color:#cfeeff;margin:34px 0 10px;letter-spacing:.2px}
+  article p{font-size:16.5px;color:#c7d2e0;margin:0 0 18px}
+  article strong{color:var(--ink)}
+  blockquote{margin:20px 0;padding:14px 18px;background:var(--panel);border-left:3px solid var(--blue);border-radius:8px;color:#cdd8e8;font-size:16px}
+  .cta{max-width:680px;margin:34px auto;padding:0 22px}
+  .cta .box{background:radial-gradient(120% 90% at 50% 0%,#13202a,#0a0e14 70%);border:1px solid #1f3a44;border-radius:16px;padding:26px 24px}
+  .cta h3{margin:0 0 10px;font-size:18px;color:var(--blue)} .cta p{font-size:15px;color:#cdd8e8;line-height:1.65;margin:0 0 16px}
+  .btn{display:inline-block;background:linear-gradient(180deg,#7fe3ff,#39b8e6);color:#05121a;font-weight:800;font-size:14.5px;letter-spacing:.3px;border-radius:10px;padding:13px 26px}
+  .btn:hover{filter:brightness(1.06);text-decoration:none}
+  .sources{max-width:680px;margin:0 auto;padding:8px 22px}
+  .sources h2{font-size:13px;color:var(--faint);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:6px}
+  .sources li{font-size:13px;color:var(--faint);margin:0 0 6px}
+  .rel{max-width:680px;margin:0 auto;padding:6px 22px 0}
+  .rel .r{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0;color:var(--ink)}
+  .rel .r:hover{border-color:#33506a;text-decoration:none} .rel .r small{display:block;color:var(--faint);font-size:12px;margin-top:4px}
+  .foot{border-top:1px solid var(--line);margin-top:30px}
+  .foot .in{max-width:680px;margin:0 auto;padding:22px;font-size:12px;color:var(--faint);line-height:1.7} .foot a{color:var(--faint);text-decoration:underline}
+  @media(max-width:520px){h1{font-size:25px}article p{font-size:16px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Why Founders Draw the Wrong Lesson After Shutdown","description":"Your post-mortem narrative feels rigorous. Research on System 1 reasoning and failure attribution shows why the lesson you extract is usually wrong, and what corrects it.","mainEntityOfPage":{"@type":"WebPage","@id":"https://the90protocol.com/learn/the-wrong-lesson-after-shutdown/"},"author":{"@type":"Organization","name":"The 90 Protocol","url":"https://the90protocol.com/"},"publisher":{"@type":"Organization","name":"The 90 Protocol","url":"https://the90protocol.com/"},"about":["failure attribution","post-mortem after shutdown","founder lessons from failure","cognitive bias after startup failure"],"inLanguage":"en"}
+</script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="/" class="logo">THE 90 PROTOCOL<small>first 90 days after the close</small></a>
+  <nav><a href="/learn/">Field notes</a><a href="/">The cockpit</a></nav>
+</div></header>
+
+<div class="wrap">
+  <div class="kicker">Field note · Cognition</div>
+  <h1>Why Founders Draw the Wrong Lesson After Shutdown</h1>
+  <p class="dek">The post-mortem narrative feels complete. You know what you would do differently. The problem is not that you are lying to yourself. The problem is that the machinery producing the lesson is not built for causal analysis. It is built for speed.</p>
+  <div class="meta">The 90 Protocol · a private instrument for founders in the first 90 days after the close</div>
+</div>
+
+<article>
+  <p>There is a moment, usually a few weeks after the close, when the analysis feels done. You have run the post-mortem. You know what you would do differently. The lesson is specific, it costs you something to hold, and that cost makes it feel true.</p>
+  <p>That feeling is not evidence. It is what a confident narrative always feels like, whether the narrative is accurate or not. And the machinery that produced it has a known weakness: it is very good at pattern recognition, and very poor at separating genuine causation from coincidence.</p>
+
+  <h2>System 1 does not care about accuracy</h2>
+  <p>Kahneman's work on the two modes of thinking describes a system that is fast, automatic, and always running. That system ran your post-mortem. It is excellent at finding a pattern that explains the evidence. It is not excellent at weighting evidence that is absent because it was never collected, or at distinguishing a cause from a correlate that happened to be visible at the time.</p>
+  <p>What System 1 produces is not an answer. It is a coherent, confident story. And the most dangerous property of a coherent, confident story is that it feels exactly like an answer.</p>
+  <p>If you built the company for three years, the data points you can recall are dense and emotionally weighted. The pattern-finding system will find the pattern that fits them. That pattern will almost certainly be real. It will also almost certainly be incomplete: over-indexed on the last six months, shaped by what you were paying attention to rather than what actually moved the outcome, and anchored to the events you remember most vividly rather than the ones that mattered most.</p>
+
+  <h2>The failure type determines the lesson you need</h2>
+  <p>Edmondson's taxonomy of organizational failures draws a line between three distinct types. Preventable failures trace back to a known process that was not followed: the fix is a process change. Complex failures involve several factors interacting in ways that were hard to predict: the fix is a system redesign. Intelligent failures are reasonable bets at the frontier, made with the best available information, that did not pay off: the fix is calibration of the bet-making process, not blame.</p>
+  <p>Each type requires a different lesson. The problem is that most founder post-mortems misassign the type. An intelligent failure at the frontier gets relabeled as a preventable one because the narrative needs an actor and a cause. The lesson becomes "I should have known better," which is not a falsifiable claim and not a usable one. It is a verdict on judgment in a situation where good judgment did not guarantee a good outcome.</p>
+  <p>The lesson drawn from a preventable failure is correct when applied to a similar preventable failure. Applied to an intelligent one, it becomes an instruction to never take a reasonable risk again, which is not a lesson. It is overcorrection dressed as wisdom.</p>
+
+  <h2>How explanatory style stretches the lesson beyond the facts</h2>
+  <p>A second distortion comes from how the lesson is scoped. Seligman's research on explanatory style identifies a dimension of stability: whether you treat the cause of an event as fixed or as changeable. After a shutdown, the attributions founders make tend to run stable and global. The company did not fail because a specific market condition did not materialize. It failed because of something the founder is or is not.</p>
+  <p>That shift from operational to personal closes off the useful range of the lesson. If the cause is specific and bounded, the lesson is actionable. If the cause is a character claim, the lesson cannot be tested and cannot be corrected. It becomes a standing verdict rather than a point of update.</p>
+  <p>The lesson worth drawing from a shutdown is specific, operational, and bounded in time. "We held on past the signal because I was measuring the wrong indicator" is a lesson. "I am not good at knowing when to quit" is a verdict that cannot be audited, and it will apply its damage to every decision you make from here whether or not it is accurate.</p>
+
+  <h2>Three checks that audit the lesson you drew</h2>
+  <p>The audit is not complicated, but it requires you to hold the lesson loosely for long enough to test it.</p>
+  <p>The first check is failure type. By Edmondson's taxonomy, what kind of failure was this? If you are assigning "I should have known" to something that was unknowable with the information you had at the time, the lesson is wrong before you get to the detail.</p>
+  <p>The second check is specificity. Can the lesson be stated as a falsifiable condition: a situation, an indicator, an action, a different outcome? A lesson that cannot be stated that way is a story, not a lesson.</p>
+  <p>The third check is directionality. Research on implementation intentions shows that a plan stated as a specific if-then produces a medium-to-large jump in follow-through compared to a general intention. The same logic applies to lessons. A lesson is only useful if it can be translated into a forward-facing condition: a specific trigger, a specific response. "If revenue is flat for three consecutive months while burn holds constant, trigger a cut to minimum viable team" is a lesson in usable form. "Be less optimistic" is not.</p>
+  <p>The post-mortem that closes on a character verdict has not completed the work. It has found a resting place for the blame. The work is to move from the narrative to the operationally testable claim, and that step does not happen automatically, because the system that produces the narrative is not the system designed to test it.</p>
+</article>
+
+<div class="cta"><div class="box">
+  <h3>Turn the lesson into a testable condition</h3>
+  <p>The 90 Protocol is a private, 90-day cockpit that takes what you learned and builds it into the instrument: specific triggers, if-then conditions, and gates that keep the big calls locked until your own readings say the conditions are met. Not a character upgrade. A structural translation of a lesson into something the automatic system can actually use. The thinking here stands on its own. The instrument is the honest next step if you want the structure built rather than held in your head.</p>
+  <a class="btn" href="/">Open the cockpit</a>
+</div></div>
+
+<div class="sources">
+  <h2>Sources</h2>
+  <ul>
+    <li>Kahneman, D. (2011), <em>Thinking, Fast and Slow</em> (System 1 versus System 2; fast pattern-matching versus effortful causal reasoning; Kahneman received the 2002 Nobel Memorial Prize in Economic Sciences for the underlying work on judgment under uncertainty).</li>
+    <li>Edmondson, A. (2011), "Strategies for Learning from Failure," <em>Harvard Business Review</em> (preventable, complex, and intelligent failures are distinct types that require different organizational and individual responses).</li>
+    <li>Seligman, M. (1990), <em>Learned Optimism</em> (explanatory style: stable and global attributions after negative events predict persistence of helplessness over actionable response; specific and bounded attributions are more accurate and more useful).</li>
+    <li>Gollwitzer, P. &amp; Sheeran, P. (2006), "Implementation Intentions and Goal Achievement: A Meta-analysis," <em>Advances in Experimental Social Psychology</em> (94 studies; if-then plans add a medium-to-large effect over goal intention alone; directly relevant to translating a lesson into a forward-facing condition).</li>
+  </ul>
+</div>
+
+<div class="rel">
+  <a class="r" href="/learn/blameless-founder-post-mortem/">The Blameless Founder Post-Mortem<small>How to run the post-mortem before you have the lesson, while the signal is still separable from the noise.</small></a>
+  <a class="r" href="/learn/explanatory-style-after-shutdown/">Explanatory Style After Shutdown<small>How you explain the failure to yourself predicts what you do next. Seligman's three dimensions, applied.</small></a>
+</div>
+
+<footer class="foot"><div class="in">
+  The 90 Protocol is an instrument, not a coach and not a promise of a comeback. It does not give financial, legal, or medical advice. If you are in crisis, contact a local emergency line or a qualified professional.<br>
+  <a href="/learn/">All field notes</a> · <a href="/">The cockpit</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a>
+</div></footer>
+</body>
+</html>
